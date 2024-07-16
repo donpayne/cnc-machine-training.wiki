@@ -8,4 +8,4 @@
 
 ## Dynamic Work Offsets
 * [Haas Documenatation](https://www.haascnc.com/productivity/control/dwo-tcpc.html)
-* [Tool Center Point Control](https://www.haascnc.com/video/tipoftheday/hxpjh4v5ieg.html)
+* [Tool Center Point Control](https://youtu.be/HxPjH4v5iEg)
