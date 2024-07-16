@@ -9,3 +9,4 @@
 ## Dynamic Work Offsets
 * [Haas Documenatation](https://www.haascnc.com/productivity/control/dwo-tcpc.html)
 * [Tool Center Point Control](https://youtu.be/HxPjH4v5iEg)
+* [G254](https://www.haascnc.com/service/codes-settings.type=gcode.machine=mill.value=G254.html)
